@@ -5,4 +5,3 @@ This repository contains the codebase, configuration and supporting documentatio
 1. [Deploy SD-Fabric With EdgeCore (TOFINO) P4 Switches and OMEC UPF](../docs/README.md)
 2. [Deploy BluePrint Version 1](./docs/blueprint/blueprintv1.md)
 3. [Deploy BluePrint Version 2 - Cloud] (Coming soon)
-[Test](../docs/README.md)
